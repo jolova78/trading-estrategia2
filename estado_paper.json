@@ -1328,12 +1328,20 @@
         "fecha_senal": "2026-11-30 05:00:00+00:00",
         "ordenes": []
       }
+    },
+    {
+      "fecha": "2026-12-02T16:48:44.308071+00:00",
+      "tipo": "GENERACION_SENALES",
+      "detalle": {
+        "fecha_senal": "2026-12-02 05:00:00+00:00",
+        "ordenes": []
+      }
     }
   ],
   "peso_posicion": 0.2,
-  "ultima_senal": "2026-11-30 05:00:00+00:00",
-  "ultima_actualizacion_motor": "2026-12-01T09:56:49.405335+00:00",
-  "capital_estimado": 8880.49,
+  "ultima_senal": "2026-12-02 05:00:00+00:00",
+  "ultima_actualizacion_motor": "2026-12-02T16:48:44.308062+00:00",
+  "capital_estimado": 8872.55,
   "reglas_motor": {
     "entrada": "Close > EMA200; EMA50 > EMA200; Close > Max20 anterior",
     "salida": "Close < EMA50",
@@ -1350,7 +1358,7 @@
     }
   ],
   "ultima_ejecucion": null,
-  "ultima_ejecucion_ordenes": "2026-12-01T09:56:49.405232+00:00",
+  "ultima_ejecucion_ordenes": "2026-12-02T16:48:44.307968+00:00",
   "ordenes_generadas": 0,
   "version_motor": "2.1.1"
 }
