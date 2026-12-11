@@ -13,7 +13,14 @@
       "fecha_compra": "2026-11-06T01:34:15.897968+00:00"
     }
   ],
-  "ordenes_pendientes": [],
+  "ordenes_pendientes": [
+    {
+      "activo": "AAPL",
+      "accion": "VENDER",
+      "motivo": "Señal de salida",
+      "ejecucion": "Próxima apertura"
+    }
+  ],
   "historial": [
     {
       "fecha": "2026-07-27T04:06:47.563953+00:00",
@@ -1384,12 +1391,27 @@
         "fecha_senal": "2026-12-09 05:00:00+00:00",
         "ordenes": []
       }
+    },
+    {
+      "fecha": "2026-12-11T10:55:08.765029+00:00",
+      "tipo": "GENERACION_SENALES",
+      "detalle": {
+        "fecha_senal": "2026-12-10 05:00:00+00:00",
+        "ordenes": [
+          {
+            "activo": "AAPL",
+            "accion": "VENDER",
+            "motivo": "Señal de salida",
+            "ejecucion": "Próxima apertura"
+          }
+        ]
+      }
     }
   ],
   "peso_posicion": 0.2,
-  "ultima_senal": "2026-12-09 05:00:00+00:00",
-  "ultima_actualizacion_motor": "2026-12-10T09:42:19.892131+00:00",
-  "capital_estimado": 8879.44,
+  "ultima_senal": "2026-12-10 05:00:00+00:00",
+  "ultima_actualizacion_motor": "2026-12-11T10:55:08.765018+00:00",
+  "capital_estimado": 8821.67,
   "reglas_motor": {
     "entrada": "Close > EMA200; EMA50 > EMA200; Close > Max20 anterior",
     "salida": "Close < EMA50",
@@ -1406,7 +1428,7 @@
     }
   ],
   "ultima_ejecucion": null,
-  "ultima_ejecucion_ordenes": "2026-12-10T09:42:19.891993+00:00",
-  "ordenes_generadas": 0,
+  "ultima_ejecucion_ordenes": "2026-12-11T10:55:08.764919+00:00",
+  "ordenes_generadas": 1,
   "version_motor": "2.1.1"
 }
