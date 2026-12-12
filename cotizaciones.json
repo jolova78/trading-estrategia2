@@ -1,77 +1,77 @@
 {
-  "actualizado": "2026-12-11T06:25:19.347250+00:00",
+  "actualizado": "2026-12-12T06:22:53.705897+00:00",
   "cotizaciones": {
     "JPM": {
-      "precio": 303.18,
-      "cambio": -9.51,
-      "porcentaje": -3.0414,
-      "apertura": 310,
-      "maximo": 315.3,
-      "minimo": 303.02,
-      "cierre_anterior": 312.69
+      "precio": 302.9,
+      "cambio": -0.28,
+      "porcentaje": -0.0924,
+      "apertura": 301.35,
+      "maximo": 307.18,
+      "minimo": 301,
+      "cierre_anterior": 303.18
     },
     "JNJ": {
-      "precio": 257.19,
-      "cambio": -9.39,
-      "porcentaje": -3.5224,
-      "apertura": 264.305,
-      "maximo": 265.4,
-      "minimo": 256.7,
-      "cierre_anterior": 266.58
+      "precio": 258.48,
+      "cambio": 1.29,
+      "porcentaje": 0.5016,
+      "apertura": 257.58,
+      "maximo": 261.8899,
+      "minimo": 257.035,
+      "cierre_anterior": 257.19
     },
     "AAPL": {
-      "precio": 341.43,
-      "cambio": -10.84,
-      "porcentaje": -3.0772,
-      "apertura": 348.2,
-      "maximo": 351.78,
-      "minimo": 340.87,
-      "cierre_anterior": 352.27
+      "precio": 338.65,
+      "cambio": -2.78,
+      "porcentaje": -0.8142,
+      "apertura": 341.42,
+      "maximo": 342.3525,
+      "minimo": 338.15,
+      "cierre_anterior": 341.43
     },
     "XOM": {
-      "precio": 161.01,
-      "cambio": -2.3,
-      "porcentaje": -1.4084,
-      "apertura": 162.8,
-      "maximo": 163.64,
-      "minimo": 160.035,
-      "cierre_anterior": 163.31
+      "precio": 152.54,
+      "cambio": -8.47,
+      "porcentaje": -5.2605,
+      "apertura": 154.5,
+      "maximo": 154.75,
+      "minimo": 152.26,
+      "cierre_anterior": 161.01
     },
     "AMZN": {
-      "precio": 249.89,
-      "cambio": -7.66,
-      "porcentaje": -2.9742,
-      "apertura": 254.77,
-      "maximo": 258.53,
-      "minimo": 249.185,
-      "cierre_anterior": 257.55
+      "precio": 252.39,
+      "cambio": 2.5,
+      "porcentaje": 1.0004,
+      "apertura": 251.09,
+      "maximo": 255.9,
+      "minimo": 250.6,
+      "cierre_anterior": 249.89
     },
     "GOOGL": {
-      "precio": 271.98,
-      "cambio": -10.56,
-      "porcentaje": -3.7375,
-      "apertura": 279.37,
-      "maximo": 282.29,
-      "minimo": 270.56,
-      "cierre_anterior": 282.54
+      "precio": 268.85,
+      "cambio": -3.13,
+      "porcentaje": -1.1508,
+      "apertura": 266.22,
+      "maximo": 269.72,
+      "minimo": 262.07,
+      "cierre_anterior": 271.98
     },
     "MSFT": {
-      "precio": 441.6,
-      "cambio": -16.29,
-      "porcentaje": -3.5576,
-      "apertura": 452.72,
-      "maximo": 463.36,
-      "minimo": 440.65,
-      "cierre_anterior": 457.89
+      "precio": 439.91,
+      "cambio": -1.69,
+      "porcentaje": -0.3827,
+      "apertura": 436.99,
+      "maximo": 443.25,
+      "minimo": 435.701,
+      "cierre_anterior": 441.6
     },
     "SPY": {
-      "precio": 703.5,
-      "cambio": -21.25,
-      "porcentaje": -2.932,
-      "apertura": 717.96,
-      "maximo": 725.58,
-      "minimo": 702.75,
-      "cierre_anterior": 724.75
+      "precio": 705.29,
+      "cambio": 1.79,
+      "porcentaje": 0.2544,
+      "apertura": 702.84,
+      "maximo": 711.43,
+      "minimo": 701.79,
+      "cierre_anterior": 703.5
     }
   }
 }
