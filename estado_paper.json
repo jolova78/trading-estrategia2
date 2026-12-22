@@ -2,18 +2,18 @@
   "version": 1,
   "modo": "PAPER",
   "capital_inicial": 10000.0,
-  "efectivo": 8818.32,
+  "efectivo": 7054.66,
   "max_posiciones": 5,
   "fecha_inicio": "2026-07-24",
-  "posiciones": [],
-  "ordenes_pendientes": [
+  "posiciones": [
     {
       "activo": "AMZN",
-      "accion": "COMPRAR",
-      "motivo": "Señal de entrada",
-      "ejecucion": "Próxima apertura"
+      "acciones": 6.557591,
+      "precio_compra": 268.95,
+      "fecha_compra": "2026-12-22T02:41:20.803395+00:00"
     }
   ],
+  "ordenes_pendientes": [],
   "historial": [
     {
       "fecha": "2026-07-27T04:06:47.563953+00:00",
@@ -1464,12 +1464,30 @@
           }
         ]
       }
+    },
+    {
+      "fecha": "2026-12-22T02:41:20.803767+00:00",
+      "tipo": "COMPRA",
+      "detalle": {
+        "activo": "AMZN",
+        "acciones": 6.557591,
+        "precio": 268.95,
+        "importe": 1763.66
+      }
+    },
+    {
+      "fecha": "2026-12-22T02:41:20.803938+00:00",
+      "tipo": "GENERACION_SENALES",
+      "detalle": {
+        "fecha_senal": "2026-12-21 05:00:00+00:00",
+        "ordenes": []
+      }
     }
   ],
   "peso_posicion": 0.2,
-  "ultima_senal": "2026-12-18 05:00:00+00:00",
-  "ultima_actualizacion_motor": "2026-12-19T00:31:31.530686+00:00",
-  "capital_estimado": 8818.32,
+  "ultima_senal": "2026-12-21 05:00:00+00:00",
+  "ultima_actualizacion_motor": "2026-12-22T02:41:20.803927+00:00",
+  "capital_estimado": 8822.0,
   "reglas_motor": {
     "entrada": "Close > EMA200; EMA50 > EMA200; Close > Max20 anterior",
     "salida": "Close < EMA50",
@@ -1479,14 +1497,14 @@
   },
   "ordenes_ejecutadas": [
     {
-      "activo": "AAPL",
-      "accion": "VENDER",
-      "motivo": "Señal de salida",
+      "activo": "AMZN",
+      "accion": "COMPRAR",
+      "motivo": "Señal de entrada",
       "ejecucion": "Próxima apertura"
     }
   ],
   "ultima_ejecucion": null,
-  "ultima_ejecucion_ordenes": "2026-12-19T00:31:31.530643+00:00",
-  "ordenes_generadas": 1,
+  "ultima_ejecucion_ordenes": "2026-12-22T02:41:20.803780+00:00",
+  "ordenes_generadas": 0,
   "version_motor": "2.1.1"
 }
