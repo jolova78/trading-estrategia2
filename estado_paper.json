@@ -2,7 +2,7 @@
   "version": 1,
   "modo": "PAPER",
   "capital_inicial": 10000.0,
-  "efectivo": 5284.0,
+  "efectivo": 7031.05,
   "max_posiciones": 5,
   "fecha_inicio": "2026-07-24",
   "posiciones": [
@@ -11,19 +11,13 @@
       "acciones": 6.557591,
       "precio_compra": 268.95,
       "fecha_compra": "2026-12-22T02:41:20.803395+00:00"
-    },
-    {
-      "activo": "SPY",
-      "acciones": 2.401214,
-      "precio_compra": 737.4,
-      "fecha_compra": "2026-12-26T01:12:53.912492+00:00"
     }
   ],
   "ordenes_pendientes": [
     {
-      "activo": "SPY",
-      "accion": "VENDER",
-      "motivo": "Señal de salida",
+      "activo": "XOM",
+      "accion": "COMPRAR",
+      "motivo": "Señal de entrada",
       "ejecucion": "Próxima apertura"
     }
   ],
@@ -1575,12 +1569,37 @@
           }
         ]
       }
+    },
+    {
+      "fecha": "2027-01-01T01:55:34.338299+00:00",
+      "tipo": "VENTA",
+      "detalle": {
+        "activo": "SPY",
+        "acciones": 2.401214,
+        "precio": 727.57,
+        "importe": 1747.05
+      }
+    },
+    {
+      "fecha": "2027-01-01T01:55:34.338455+00:00",
+      "tipo": "GENERACION_SENALES",
+      "detalle": {
+        "fecha_senal": "2026-12-31 05:00:00+00:00",
+        "ordenes": [
+          {
+            "activo": "XOM",
+            "accion": "COMPRAR",
+            "motivo": "Señal de entrada",
+            "ejecucion": "Próxima apertura"
+          }
+        ]
+      }
     }
   ],
   "peso_posicion": 0.2,
-  "ultima_senal": "2026-12-30 05:00:00+00:00",
-  "ultima_actualizacion_motor": "2026-12-31T01:43:36.805241+00:00",
-  "capital_estimado": 8817.58,
+  "ultima_senal": "2026-12-31 05:00:00+00:00",
+  "ultima_actualizacion_motor": "2027-01-01T01:55:34.338447+00:00",
+  "capital_estimado": 8802.42,
   "reglas_motor": {
     "entrada": "Close > EMA200; EMA50 > EMA200; Close > Max20 anterior",
     "salida": "Close < EMA50",
@@ -1591,13 +1610,13 @@
   "ordenes_ejecutadas": [
     {
       "activo": "SPY",
-      "accion": "COMPRAR",
-      "motivo": "Señal de entrada",
+      "accion": "VENDER",
+      "motivo": "Señal de salida",
       "ejecucion": "Próxima apertura"
     }
   ],
   "ultima_ejecucion": null,
-  "ultima_ejecucion_ordenes": "2026-12-31T01:43:36.805017+00:00",
+  "ultima_ejecucion_ordenes": "2027-01-01T01:55:34.338313+00:00",
   "ordenes_generadas": 1,
   "version_motor": "2.1.1"
 }
