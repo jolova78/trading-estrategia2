@@ -2,7 +2,7 @@
   "version": 1,
   "modo": "PAPER",
   "capital_inicial": 10000.0,
-  "efectivo": 7031.05,
+  "efectivo": 5270.57,
   "max_posiciones": 5,
   "fecha_inicio": "2026-07-24",
   "posiciones": [
@@ -11,16 +11,15 @@
       "acciones": 6.557591,
       "precio_compra": 268.95,
       "fecha_compra": "2026-12-22T02:41:20.803395+00:00"
-    }
-  ],
-  "ordenes_pendientes": [
+    },
     {
       "activo": "XOM",
-      "accion": "COMPRAR",
-      "motivo": "Señal de entrada",
-      "ejecucion": "Próxima apertura"
+      "acciones": 10.761562,
+      "precio_compra": 163.59,
+      "fecha_compra": "2027-01-02T01:59:28.429253+00:00"
     }
   ],
+  "ordenes_pendientes": [],
   "historial": [
     {
       "fecha": "2026-07-27T04:06:47.563953+00:00",
@@ -1594,12 +1593,30 @@
           }
         ]
       }
+    },
+    {
+      "fecha": "2027-01-02T01:59:28.429700+00:00",
+      "tipo": "COMPRA",
+      "detalle": {
+        "activo": "XOM",
+        "acciones": 10.761562,
+        "precio": 163.59,
+        "importe": 1760.48
+      }
+    },
+    {
+      "fecha": "2027-01-02T01:59:28.430046+00:00",
+      "tipo": "GENERACION_SENALES",
+      "detalle": {
+        "fecha_senal": "2026-12-31 05:00:00+00:00",
+        "ordenes": []
+      }
     }
   ],
   "peso_posicion": 0.2,
   "ultima_senal": "2026-12-31 05:00:00+00:00",
-  "ultima_actualizacion_motor": "2027-01-01T01:55:34.338447+00:00",
-  "capital_estimado": 8802.42,
+  "ultima_actualizacion_motor": "2027-01-02T01:59:28.430034+00:00",
+  "capital_estimado": 8801.78,
   "reglas_motor": {
     "entrada": "Close > EMA200; EMA50 > EMA200; Close > Max20 anterior",
     "salida": "Close < EMA50",
@@ -1609,14 +1626,14 @@
   },
   "ordenes_ejecutadas": [
     {
-      "activo": "SPY",
-      "accion": "VENDER",
-      "motivo": "Señal de salida",
+      "activo": "XOM",
+      "accion": "COMPRAR",
+      "motivo": "Señal de entrada",
       "ejecucion": "Próxima apertura"
     }
   ],
   "ultima_ejecucion": null,
-  "ultima_ejecucion_ordenes": "2027-01-01T01:55:34.338313+00:00",
-  "ordenes_generadas": 1,
+  "ultima_ejecucion_ordenes": "2027-01-02T01:59:28.429745+00:00",
+  "ordenes_generadas": 0,
   "version_motor": "2.1.1"
 }
